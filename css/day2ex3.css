@@ -1,0 +1,53 @@
+/*day2ex3.css*/
+body{
+    h1{
+        background-color: lightblue;
+        height: 100px;
+        margin: auto;
+        border-color: black;
+
+    }
+    .login-btn{
+        position:  absolute ;
+        top: 10px;
+        right: 10px;
+        background: white;
+        padding: 10px;
+        border: 20px ;
+     }
+     .container{
+        display: flex;
+        margin: 40px;
+        justify-content: space-around;
+     }
+
+     .menu-box{
+        border: 1px solid#ddd;
+        border-radius: 8px;
+        padding: 20px;
+        width: 40%;
+     }
+     .menu-box h2{
+         margin-top: auto;
+     }
+
+    .vertical-menu a {
+        display: block;
+        background-color: azure;
+          border: 2px solid #ddd;
+          padding: 8px 12px;
+          margin: 10px  0;
+          border-radius: 5px;
+            color:#333;
+        }
+    }
+    .horizontal-menu a{
+        display: inline-block;
+        background-color: azure;
+        margin: 10px 10px 0 0 ;
+        border: 2px solid #ddd;
+        border-radius: 5px;
+        padding: 1px;
+    }
+}
+/**/

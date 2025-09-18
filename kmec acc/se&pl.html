@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display:flex;
+            align-items: center;
+            justify-content: space-around;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            margin-left: 600px;
+            background: #333;
+        }
+            .card{
+            padding: 20px;
+            height: fit-content;
+            border-radius: 6px;
+            display: flex;
+            box-shadow: rgba(0,0,0,0.1);
+            max-width: 360px;
+            color: white;
+            background: #4CAF50;
+        }
+        .profile-pic{
+            padding: 10px;
+            border-radius: 50%;
+            display: block;
+            object-fit: cover;
+            margin: 2rem 2rem 0.5rem;
+            border: 2px solid #e0e6ef;
+        }
+        .title{
+            text-align: center;
+      margin: 0.25rem 0 1rem;
+      font-size: 1.6rem;
+      color: #263238;
+      letter-spacing: 0.5px;
+       color: white;
+    }
+
+    .details {
+      list-style: none;
+      margin: 0 0 1rem;
+      padding: 0 0.75rem;
+       color: white;
+    }
+    .details li {
+      margin: 0.35rem 0;
+       color: white;
+    }
+    .details .label {
+      font-weight: 600;
+      color: #37474f;
+      min-width: 96px;
+      display: inline-block;
+       color: white;
+    }
+
+    .about {
+      line-height: 1.6;
+      color: #4a5568;
+      padding: 0 0.75rem 1rem;
+      margin: 0;
+       color: white;
+    }
+
+
+    </style>
+</head>
+<body>
+    <main class="card" role="main">
+        <header>
+        <img  class="profile-pic" src="profile.png" alt="Profile image">
+        <h1 class="title" >Personal Portfolio Splash</h1>
+        <nav> 
+        <ul class="details">
+            <li><span class="lable">Name:</span><span class="value">G.Jayanth</span></li>
+            <li><span class="lable">RollNo:</span><span class="value">245521748080</span></li>
+            <li><span class="lable">Email:</span><span class="value">jayanth.gongidi@gmail.com</span></li>
+            <li><span class="lable">Department:</span><span class="value">CSE(AI&ML)</span></li>
+          </ul>
+          <p class="about">
+       Learing and understanding Web development is an lovable task , at first i thought that web development is perrty hard to learn but  when i started to understand the acutal subject and the meaning of every single tag in html , it made me feel easy to learn the html. Aaprt from html its important to learn CSS also , currently i'm learning CSS in depth.
+    </p>
+    </nav>
+     <footer>
+        &copy;Text and Links to social media.
+    </footer>
+</header>
+</main>
+</body>
+</html>

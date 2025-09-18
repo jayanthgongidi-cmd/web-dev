@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Feature Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: #f5f5f5;
+      padding: 20px;
+    }
+
+    main {
+      max-width: 900px;
+      margin: auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    h1, h2 {
+      text-align: center;
+      color: #333;
+    }
+    dl {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 8px 18px;
+      margin-bottom: 40px;
+    }
+    dt {
+      font-weight: bold;
+      color: #444;
+    }
+    dd {
+      margin: 0;
+      color: #666;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+      text-align: center;
+    }
+
+    caption {
+      font-weight: bold;
+      margin-bottom: 10px;
+      font-size: 1.2em;
+    }
+
+    th, td {
+      border: 1px solid #ccc;
+      padding: 12px;
+    }
+
+    th[scope="row"] {
+      text-align: left;
+      background: #f0f0f0;
+    }
+
+    tbody tr:nth-child(odd) {
+      background: #fafafa;
+    }
+
+    td.recommended,
+    th.recommended {
+      background: #e0f7e9;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Gphone X Features</h1>
+
+    <section>
+      <h2>Specifications</h2>
+      <dl>
+        <dt>Processor</dt>
+        <dd>Octa-core 3.2 GHz</dd>
+        <dt>Display</dt>
+        <dd>6.5-inch AMOLED, 120Hz</dd>
+        <dt>Battery</dt>
+        <dd>5000 mAh fast charge</dd>
+        <dt>Storage</dt>
+        <dd>256GB internal, expandable</dd>
+        <dt>Camera</dt>
+        <dd>108 MP triple-lens</dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Compare Our Models</h2>
+      <table>
+        <caption>Product Comparison</caption>
+        <thead>
+          <tr>
+            <th scope="col">Features</th>
+            <th scope="col">Model A</th>
+            <th scope="col" class="recommended">Model B (Recommended)</th>
+            <th scope="col">Model C</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Processor</th>
+            <td>Quad-core 2.5 GHz</td>
+            <td class="recommended">Octa-core 3.2 GHz</td>
+            <td>Octa-core 2.8 GHz</td>
+          </tr>
+          <tr>
+            <th scope="row">Display</th>
+            <td>6.1" LCD 60Hz</td>
+            <td class="recommended">6.5" AMOLED 120Hz</td>
+            <td>6.3" OLED 90Hz</td>
+          </tr>
+          <tr>
+            <th scope="row">Battery</th>
+            <td>3500 mAh</td>
+            <td class="recommended">5000 mAh</td>
+            <td>4500 mAh</td>
+          </tr>
+          <tr>
+            <th scope="row">Storage</th>
+            <td>128GB</td>
+            <td class="recommended">256GB</td>
+            <td>128GB</td>
+          </tr>
+          <tr>
+            <th scope="row">Camera</th>
+            <td>48 MP dual</td>
+            <td class="recommended">108 MP triple</td>
+            <td>64 MP dual</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>

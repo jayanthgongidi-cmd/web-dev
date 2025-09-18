@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Company Page</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+  }
+
+  section {
+    padding: 40px 20px;
+    text-align: center;
+  }
+  section h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+  }
+
+  .team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  .team-member {
+    background: #f8f8f8;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+  }
+  .team-member img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+  }
+  .team-member h3 {
+    margin: 10px 0 5px;
+  }
+  .team-member p {
+    color: #555;
+  }
+
+  .timeline {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap; 
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  .milestone {
+    background: #e9f5ff;
+    padding: 20px;
+    border-radius: 8px;
+    flex: 0 0 200px;
+    text-align: center;
+  }
+  .milestone h4 {
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+    color:blue;
+  }
+
+  footer {
+    background: #222;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+  }
+</style>
+</head>
+<body>
+
+<section id="mission">
+  <h2>Our Mission</h2>
+  <p>We strive to innovate and deliver world-class solutions that empower businesses to grow sustainably.</p>
+</section>
+<section id="team">
+  <h2>Meet Our Team</h2>
+  <div class="team-grid">
+    <div class="team-member">
+      <img src="ceo.jpg" alt="CEO portrait">
+      <h3>Gongidi Jayanth</h3>
+      <p>Chief Executive Officer</p>
+    </div>
+    <div class="team-member">
+      <img src="cto.jpg" alt="CTO portrait">
+      <h3>Abhilash Rao</h3>
+      <p>Chief Technology Officer</p>
+    </div>
+    <div class="team-member">
+      <img src="cfo.jpg" alt="CFO portrait">
+      <h3>Lakapathi Akhil</h3>
+      <p>Chief Financial Officer</p>
+    </div>
+    <div class="team-member">
+      <img src="designer.jpg" alt="Lead Designer portrait">
+      <h3>Ch Akhil Kumar</h3>
+      <p>Lead Designer</p>
+    </div>
+  </div>
+</section>
+
+<section id="timeline">
+  <h2>Our Journey</h2>
+  <div class="timeline">
+    <div class="milestone">
+      <h4>2015</h4>
+      <p>Company founded with a vision for innovation.</p>
+    </div>
+    <div class="milestone">
+      <h4>2017</h4>
+      <p>Launched our first successful product line.</p>
+    </div>
+    <div class="milestone">
+      <h4>2020</h4>
+      <p>Expanded globally to over 15 countries.</p>
+    </div>
+    <div class="milestone">
+      <h4>2023</h4>
+      <p>Introduced AI-powered solutions for clients.</p>
+    </div>
+  </div>
+</section>
+<footer>
+  <p>Contact us: info@company.com | +1 (555) 123-4567</p>
+  <p>123 Innovation Drive, Tech City</p>
+</footer>
+
+</body>
+</html>

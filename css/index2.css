@@ -1,0 +1,18 @@
+/*index2.css*/
+body{
+    *{
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    h1{
+        color: red;
+    }
+
+    .highlight {
+        background: hsl(60, 100%, 50%);
+        color:black;
+    }
+    #special{
+        font-size: 24px;
+    }
+
+}

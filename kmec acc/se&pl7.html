@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+            background-color: #f3f3f3;
+            color: aliceblue;
+            background-image: ;
+        }
+        h1, h2{
+            font-weight: bold;
+        }
+        .hero{
+            position: relative;      
+           display: inline-block;
+        }
+        .hero img{
+            width: 100%;
+            display: block;
+        }
+
+        .text-overlay {
+          position: absolute;      
+          top: 50%;                 
+          left: 50%;               
+          transform: translate(-50%, -50%);
+          color: white;            
+          font-size: 2rem;
+          font-weight: bold;
+          background: rgba(0, 0, 0, 0.4); 
+          padding: 10px 20px;
+          border-radius: 8px;
+        }
+        .gallery{
+          width:100%;
+        }
+        .wide{
+         width: 100%;
+         padding: 20px;
+        }
+        .wide img{
+            width: 100%;
+            align-content: center;
+        }
+        figcaption{
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <section class="hero">
+            <img src="https://www.outtraveler.com/media-library/top-15-world-vacation-destinations.jpg?id=33673330&width=800&quality=85" alt="">
+            <div class="text-overlay">The Paradise </div>
+        </section>
+
+        <section class="gallery">
+         <h2 class="section-title">Photo Gallery</h2>
+    <div class="grid">
+      <figure class="wide">
+        <img src="https://images.unsplash.com/photo-1720699338961-07c44f7eff31?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDM1fHx8ZW58MHx8fHx8" alt="Turquoise lagoon with mountains">
+        <figcaption>Crystal clear lagoon surrounded by lush mountains.</figcaption>
+      </figure>
+
+      <figure>
+        <img src="https://media.istockphoto.com/id/1300163718/photo/blurred-of-tropical-colorful-sunset-over-ocean-on-the-beach-at-thailand-tourism-background.jpg?s=612x612&w=0&k=20&c=LRDWMEp2XQ6OcNxKWPVEBF5Gnyui6Qu-a4asd9xCvoQ=" alt=" Sunset over ocean">
+        <figcaption>Breathtaking sunset over the horizon.</figcaption>
+      </figure>
+
+      <figure class="tall">
+        <img src="https://media.istockphoto.com/id/155385658/photo/waterfall.jpg?s=612x612&w=0&k=20&c=K3KBxzCFMP8RPKRzNjIGv8ivh9m-HUBINOtjgknwWR0=" alt="Waterfall in rainforest">
+        <figcaption>Hidden waterfall deep inside the rainforest.</figcaption>
+      </figure>
+
+      <figure>
+        <img src="https://www.shutterstock.com/image-photo/idyllic-wallpaper-hammock-on-tropical-600nw-2487638163.jpg" alt="Beach hammock between palms">
+        <figcaption>Relaxing hammock on a secluded beach.</figcaption>
+      </figure>
+
+      <figure class="wide">
+        <img src="https://media.istockphoto.com/id/1479973697/photo/ubud-is-the-home-stay-of-local-craftman.jpg?s=612x612&w=0&k=20&c=5uTUS9_nX3-jP4drtapSU1LSq4wE5Nh_n2TsAHDGLVc=" alt="Local village market">
+        <figcaption>Colorful local market full of tropical fruits.</figcaption>
+      </figure>
+
+      <figure>
+        <img src="https://lens.usercontent.google.com/image?vsrid=CJiYmZvQ1p-96AEQAhgBIiQxOWI2YWIyOS0zZTI3LTQ0MDItYjc4ZS0yYTJhYjNhMGI5MWMyBiICc2woNzjtjrrv2uGPAw&gsessionid=jXGyDqQ7GRFlXFJYRmtcbdHtUIeOho9ml69RGTblNES_4XLbeA4nvA" alt="Kayaks on the shore">
+        <figcaption>Adventure awaits with kayaking along the coast.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+</body>
+</html>

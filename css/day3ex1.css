@@ -1,0 +1,25 @@
+/*day3ex1.css*/
+body{
+    :root{
+ --main-color: #2dd4bf;
+ --surface: #111827;
+ --radius: 12px;
+ --gap: 1rem;
+}
+.button{
+ color: var(--main-color);
+ background: var(--surface);
+ border-radius: var(--radius);
+ padding: var(--gap);
+}
+.theme-dark{ --surface: #0b1220; }
+.grid{
+h1{
+    font-size: clamp(1.25rem,4vw,2.25rem);
+}
+h2{
+     font-size: clamp(1.25rem,4vw,2.25rem);
+}
+sid
+}
+}

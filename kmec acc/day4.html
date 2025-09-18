@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<form action="/submit" method="post">
+  <label for="name">Name:</label>
+  <input type="text" id="name" name="username" required><br><br>
+
+  <label for="gender">Gender:</label>
+  <input type="radio" id="male" name="gender" value="male"> Male
+  <input type="radio" id="female" name="gender" value="female"> Female <br><br>
+
+  <label for="country">Country:</label>
+  <select id="country" name="country">
+
+  <option value="india">India</option>
+    <option value="usa">USA</option>
+    <option value="uk">UK</option>
+  </select><br><br>
+
+  <textarea name="message" rows="4" cols="30" placeholder="Enter message"></textarea><br><br>
+
+  <button type="submit">Submit</button>
+</form>
+</body>
+</html>
